@@ -37,6 +37,7 @@ Articles 51 to 63 (transitory provisions) are omitted from official texts since 
 | [article-26.md](article-26.md) | [ga/airteagal-26.md](ga/airteagal-26.md) |
 | [article-27.md](article-27.md) | [ga/airteagal-27.md](ga/airteagal-27.md) |
 | [article-28.md](article-28.md) | [ga/airteagal-28.md](ga/airteagal-28.md) |
+| [article-28a.md](article-28a.md) | [ga/airteagal-28a.md](ga/airteagal-28a.md) |
 | [article-29.md](article-29.md) | [ga/airteagal-29.md](ga/airteagal-29.md) |
 | [article-30.md](article-30.md) | [ga/airteagal-30.md](ga/airteagal-30.md) |
 | [article-31.md](article-31.md) | [ga/airteagal-31.md](ga/airteagal-31.md) |
