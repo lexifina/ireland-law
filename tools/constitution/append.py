@@ -1,6 +1,11 @@
 """Recreate international/british-irish-agreement-1998/ (reference text named by Article 29.7 of the Constitution).
 
     python -X utf8 tools/constitution/append.py british-irish-agreement [--html FILE] [--out DIR]
+    python -X utf8 tools/constitution/append.py article-28a [--en FILE --ga FILE]
+
+article-28a: reads the Constitution as the eISB publishes it (English and Irish pages, fetched or given) and writes
+bunreacht/article-28a.md and bunreacht/ga/airteagal-28a.md (Article 28A, inserted by the Twentieth Amendment of
+the Constitution Act, 1999, signed 23 June 1999), in the format of the other Article files.
 
 Reads the text of the Agreement between the Government of the United Kingdom of Great Britain and Northern
 Ireland and the Government of Ireland (Belfast, 10 April 1998), with its Annex 1 (the agreement reached in the
@@ -109,8 +114,50 @@ def write(out, d):
             fh.write('# ' + t + '\n\n' + '\n\n'.join(body) + '\n')
 
 
+EISB = {'en': 'https://www.irishstatutebook.ie/eli/cons/en/html', 'ga': 'https://www.irishstatutebook.ie/eli/cons/ga/html'}
+
+
+def fetch(url):
+    return urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=90).read().decode('utf-8', 'replace')
+
+
+def cons_articles(s, lang):
+    """{path: text} for every Article of an eISB Constitution page (part headings dropped)."""
+    s = s[s.find('<body'):]
+    if 'name="index"' in s:
+        s = s[:s.find('name="index"')]
+    parts = re.split(r'<a name="(article\d+[a-zA-Z]?|part\d+|preamble)"[^>]*></a>', s)
+    out = {}
+    for i in range(1, len(parts), 2):
+        key, chunk = parts[i], parts[i + 1]
+        if not key.startswith('article'):
+            continue
+        ps = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', m.group(1)))).strip()
+              for m in re.finditer(r'<p[^>]*>(.*?)</p>', chunk, re.S)]
+        ps = [p for p in ps if p]
+        num = key[7:].upper()
+        if ps and re.fullmatch(r'(ARTICLE|AIRTEAGAL) ' + num, ps[0], re.I):
+            ps = ps[1:]
+        head = ('Article ' if lang == 'en' else 'Airteagal ') + num
+        fn = 'bunreacht/' + ('article-' if lang == 'en' else 'ga/airteagal-') + num.lower() + '.md'
+        out[fn] = head + '\n\n' + '\n\n'.join(ps) + '\n'
+    return out
+
+
+def article_28a(a):
+    for lang in ('en', 'ga'):
+        flag = '--' + lang
+        src = open(a[a.index(flag) + 1], encoding='utf-8').read() if flag in a else fetch(EISB[lang])
+        for fn, t in cons_articles(src, lang).items():
+            if fn.endswith('-28a.md'):
+                with open(fn, 'w', encoding='utf-8', newline='\n') as fh:
+                    fh.write(t)
+
+
 def main():
     a = sys.argv[1:]
+    if a and a[0] == 'article-28a':
+        return article_28a(a)
     if not a or a[0] != 'british-irish-agreement':
         sys.exit(__doc__)
     src = open(a[a.index('--html') + 1], encoding='utf-8', errors='replace').read() if '--html' in a else \
