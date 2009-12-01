@@ -1,0 +1,3 @@
+# Airteagal 7
+
+Rinneadh an Conradh seo, dá ngairtear Conradh Liospóin, a tharraingt suas i scríbhinn bhunaidh amháin sa Bhéarla, sa Bhulgáiris, sa Danmhairgis, san Eastóinis, san Fhionlainnis, sa Fhraincis, sa Ghaeilge, sa Ghearmáinis, sa Ghréigis, san Iodáilis, sa Laitvis, sa Liotuáinis, sa Mháltais, san Ollainnis, sa Pholainnis, sa Phortaingéilis, sa Rómáinis, sa tSeicis, sa tSlóivéinis, sa tSlóvaicis, sa Spáinnis, sa tSualainnis agus san Ungáiris agus comhúdarás ag na téacsanna i ngach ceann de na teangacha sin; taiscfear é i gcartlann Rialtas Phoblacht na hIodáile agus cuirfidh an Rialtas sin cóip dheimhnithe chuig Rialtas gach ceann eile de na Stáit shínitheacha.
