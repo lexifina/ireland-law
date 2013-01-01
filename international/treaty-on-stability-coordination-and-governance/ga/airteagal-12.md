@@ -1,0 +1,13 @@
+# Airteagal 12
+
+1. Tiocfaidh Ceannairí Stáit nó Rialtais na bPáirtithe Conarthacha a bhfuil an euro mar airgeadra acu le chéile go neamhfhoirmiúil i gCruinnithe Mullaigh Euro, in éineacht le hUachtarán an Choimisiúin Eorpaigh. Iarrfar ar Uachtarán an Bhainc Ceannais Eorpaigh páirt a ghlacadh i gcruinnithe den sórt sin. Ceapfaidh Ceannairí Stáit nó Rialtais na bPáirtithe Conarthacha a bhfuil an euro mar airgeadra acu Uachtarán an Chruinnithe Mullaigh Euro trí thromlach simplí ag an am céanna a thoghfaidh an Chomhairle Eorpach a hUachtarán agus don tréimhse oifige chéanna.
+
+2. Beidh Cruinnithe Mullaigh Euro ann nuair a bheidh gá leo, agus ar a laghad dhá uair in aghaidh na bliana, chun plé a dhéanamh ar cheisteanna maidir leis na freagrachtaí sonracha a chomhroinneann na Páirtithe Conarthacha a bhfuil an euro mar airgeadra acu i ndáil leis an airgeadra aonair, ar shaincheisteanna eile a bhainfidh le rialachas an limistéir euro agus leis na rialacha a mbeidh feidhm acu maidir leis, agus ar threoshuímh straitéiseacha chun beartais eacnamaíocha a sheoladh chun cur leis an gcóineasú sa limistéar euro.
+
+3. Maidir le Ceannairí Stáit nó Rialtais na bPáirtithe Conarthacha seachas iad siúd a bhfuil an euro mar airgeadra acu, a mbeidh an Conradh seo daingnithe acu, glacfaidh siad páirt i bpléití Cruinnithe Mullaigh Euro a bhainfidh le hiomaíochas le haghaidh na bPáirtithe Conarthacha, le modhnú ar ollstruchtúr foriomlán an limistéir euro agus na rialacha bunúsacha a mbeidh feidhm acu maidir leis sa todhchaí agus, ina theannta sin, nuair is cuí agus uair in aghaidh na bliana ar a laghad, i bpléití maidir le saincheisteanna sonracha a bhainfidh le cur chun feidhme an Chonartha seo ar Chobhsaíocht, ar Chomhordú agus ar Rialachas san Aontas Eacnamaíoch agus Airgeadaíochta.
+
+4. Áiritheoidh Uachtarán an Chruinnithe Mullaigh Euro ullmhúchán agus leanúnachas na gCruinnithe Mullaigh Euro, i ndlúthchomhar le hUachtarán an Choimisiúin Eorpaigh. Is ar an nGrúpa Euro a chuirfear cúram ullmhúcháin na gCruinnithe Mullaigh Euro, maraon leis na bearta a leanfaidh astu, agus féadfar cuireadh a thabhairt dá Uachtarán freastal ar chruinnithe den sórt sin chun na críche sin.
+
+5. Féadfar cuireadh a thabhairt d'Uachtarán Pharlaimint na hEorpa chun go n-éistfear leis nó léi. Déanfaidh Uachtarán an Chruinnithe Mullaigh Euro tuarascáil a thíolacadh do Pharlaimint na hEorpa tar éis gach ceann de na Cruinnithe Mullaigh Euro.
+
+6. Coimeádfaidh Uachtarán an Chruinnithe Mullaigh Euro na Páirtithe Conarthacha seachas iad siúd a bhfuil an euro mar airgeadra acu agus Ballstáit eile an Aontais Eorpaigh ar an eolas go mion maidir le hullmhúchán na gCruinnithe Mullaigh Euro agus maidir leis na torthaí a bheidh orthu.

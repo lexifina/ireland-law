@@ -1,0 +1,3 @@
+# Airteagal 9
+
+Agus iad ag cur le comhordú an bheartais eacnamaíoch, mar a shainmhínítear sa Chonradh ar Fheidhmiú an Aontais Eorpaigh é, geallann na Páirtithe Conarthacha go n-oibreoidh siad i gcomhpháirt i dtreo beartais eacnamaíoch lena gcothaítear feidhmiú cuí an aontais eacnamaíoch agus airgeadaíochta agus an fás eacnamaíoch trí chóineasú agus iomaíochas feabhsaithe. Chuige sin, déanfaidh na Páirtithe Conarthacha na gníomhaíochtaí agus na bearta is gá sna réimsí uile atá fíor-riachtanach d’fheidhmiú cuí an limistéir euro chun na cuspóirí a shaothrú arb éard iad an t-iomaíochas a chothú, an fhostaíocht a chur chun cinn, rannchuidiú tuilleadh le hinbhuanaitheacht bhreise an airgeadais phoiblí agus an chobhsaíocht airgeadais a athneartú.

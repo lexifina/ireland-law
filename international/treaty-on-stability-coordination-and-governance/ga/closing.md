@@ -1,0 +1,3 @@
+# Foirmle dheiridh
+
+Arna dhéanamh sa Bhruiséil an dara lá seo de Mhárta sa bhliain dhá mhíle is a dó dhéag. Tarraingíodh an Conradh seo suas i scríbhinn bhunaidh amháin sa Bhéarla, sa Bhulgáiris, sa Danmhairgis, san Eastóinis, san Fhionlainnis, sa Fhraincis, sa Ghaeilge, sa Ghearmáinis, sa Ghréigis, san Iodáilis, sa Laitvis, sa Liotuáinis, sa Mháltais, san Ollainnis, sa Pholainnis, sa Phortaingéilis, sa Rómáinis, sa tSlóivéinis, sa tSlóvaicis, sa Spáinnis, sa tSualainnis agus san Ungáiris, agus comhúdarás ag na téacsanna i ngach ceann de na teangacha sin, agus taiscfear é i gcartlann an Taiscí agus déanfaidh an Taiscí cóip dheimhnithe a tharchur chuig gach ceann de na Páirtithe Conarthacha.
