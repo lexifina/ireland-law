@@ -1,0 +1,3 @@
+# Airteagal 10
+
+De réir cheanglais na gConarthaí ar a bhfuil an tAontas Eorpach fothaithe, tá na Páirtithe Conarthacha ullamh i ngach cás inar cuí agus inar gá, chun leas gníomhach a bhaint as bearta is sonrach do na Ballstáit sin a bhfuil an euro mar airgeadra acu, dá bhforáiltear in Airteagal 136 den Chonradh ar Fheidhmiú an Aontais Eorpaigh, agus as an gcomhar feabhsaithe dá bhforáiltear in Airteagal 20 den Chonradh ar an Aontas Eorpach agus in Airteagal 326 go hAirteagal 334 den Chonradh ar Fheidhmiú an Aontais Eorpaigh maidir le hábhair atá fíor-riachtanach d'fheidhmiú cuí an limistéir euro, gan an bonn a bhaint den mhargadh inmheánach.

@@ -1,0 +1,3 @@
+# Article 10
+
+In accordance with the requirements of the Treaties on which the European Union is founded, the Contracting Parties stand ready to make active use, whenever appropriate and necessary, of measures specific to those Member States whose currency is the euro, as provided for in Article 136 of the Treaty on the Functioning of the European Union, and of enhanced cooperation, as provided for in Article 20 of the Treaty on European Union and in Articles 326 to 334 of the Treaty on the Functioning of the European Union on matters that are essential for the proper functioning of the euro area, without undermining the internal market.

@@ -1,0 +1,3 @@
+# Article 9
+
+Building upon economic policy coordination, as defined in the Treaty on the Functioning of the European Union, the Contracting Parties undertake to work jointly towards an economic policy that fosters the proper functioning of the economic and monetary union and economic growth through enhanced convergence and competitiveness. To that end, the Contracting Parties shall take the necessary actions and measures in all the areas which are essential to the proper functioning of the euro area in pursuit of the objectives of fostering competitiveness, promoting employment, contributing further to the sustainability of public finances and reinforcing financial stability.
