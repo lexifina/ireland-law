@@ -30,7 +30,11 @@ RESOLVED to continue the process of creating an ever closer union among the peop
 
 IN VIEW of further steps to be taken in order to advance European integration,
 
+HAVE DECIDED to establish a European Union and to this end have designated as their Plenipotentiaries:
+
 (List of plenipotentiaries not reproduced)
+
+WHO, having exchanged their full powers, found in good and due form, have agreed as follows:
 
 TITLE I
 

@@ -20,7 +20,11 @@ RESOLVED by thus pooling their resources to preserve and strengthen peace and li
 
 DETERMINED to promote the development of the highest possible level of knowledge for their peoples through a wide access to education and through its continuous updating,
 
+and to this end HAVE DESIGNATED as their Plenipotentiaries:
+
 (List of plenipotentiaries not reproduced)
+
+WHO, having exchanged their full powers, found in good and due form, have agreed as follows.
 
 PART ONE
 

@@ -30,7 +30,11 @@ AR A BHEITH BEARTAITHE ACU leanúint den síorphróiseas ionsar aontas buandlúi
 
 I bhFIANAISE na gcéimeanna eile is gá a ghlacadh chun an lánpháirtíocht Eorpach a chur ar aghaidh,
 
+TAR ÉIS CINNEADH Aontas Eorpach a bhunú agus chun na críche sin tar éis na daoine seo a leanas a cheapadh mar lánchumhachtaigh:
+
 (liosta na lánchumhachtach gan atáirgeadh)
+
+NOCH A RINNE, tar éis dóibh a Lánchumhachtaí, agus iad i bhfoirm cheart chuí, a thabhairt ar aird a chéile, comhaontú mar a leanas:
 
 TEIDEAL I
 
