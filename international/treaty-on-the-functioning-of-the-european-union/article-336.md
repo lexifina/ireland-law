@@ -1,0 +1,5 @@
+# Article 336
+
+(ex Article 283 TEC)
+
+The European Parliament and the Council shall, acting by means of regulations in accordance with the ordinary legislative procedure and after consulting the other institutions concerned, lay down the Staff Regulations of Officials of the European Union and the Conditions of Employment of other servants of the Union.

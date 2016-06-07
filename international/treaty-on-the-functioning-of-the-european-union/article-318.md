@@ -1,0 +1,7 @@
+# Article 318
+
+(ex Article 275 TEC)
+
+The Commission shall submit annually to the European Parliament and to the Council the accounts of the preceding financial year relating to the implementation of the budget. The Commission shall also forward to them a financial statement of the assets and liabilities of the Union.
+
+The Commission shall also submit to the European Parliament and to the Council an evaluation report on the Union's finances based on the results achieved, in particular in relation to the indications given by the European Parliament and the Council pursuant to Article 319.

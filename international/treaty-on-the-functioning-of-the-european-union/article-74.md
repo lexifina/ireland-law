@@ -1,0 +1,5 @@
+# Article 74
+
+(ex Article 66 TEC)
+
+The Council shall adopt measures to ensure administrative cooperation between the relevant departments of the Member States in the areas covered by this Title, as well as between those departments and the Commission. It shall act on a Commission proposal, subject to Article 76, and after consulting the European Parliament.

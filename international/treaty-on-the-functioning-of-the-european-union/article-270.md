@@ -1,0 +1,5 @@
+# Article 270
+
+(ex Article 236 TEC)
+
+The Court of Justice of the European Union shall have jurisdiction in any dispute between the Union and its servants within the limits and under the conditions laid down in the Staff Regulations of Officials and the Conditions of Employment of other servants of the Union.

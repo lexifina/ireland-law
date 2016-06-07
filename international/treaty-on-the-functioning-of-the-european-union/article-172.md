@@ -1,0 +1,7 @@
+# Article 172
+
+(ex Article 156 TEC)
+
+The guidelines and other measures referred to in Article 171(1) shall be adopted by the European Parliament and the Council, acting in accordance with the ordinary legislative procedure and after consulting the Economic and Social Committee and the Committee of the Regions.
+
+Guidelines and projects of common interest which relate to the territory of a Member State shall require the approval of the Member State concerned.

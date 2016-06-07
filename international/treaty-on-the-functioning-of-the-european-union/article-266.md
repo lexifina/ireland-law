@@ -1,0 +1,7 @@
+# Article 266
+
+(ex Article 233 TEC)
+
+The institution, body, office or entity whose act has been declared void or whose failure to act has been declared contrary to the Treaties shall be required to take the necessary measures to comply with the judgment of the Court of Justice of the European Union.
+
+This obligation shall not affect any obligation which may result from the application of the second paragraph of Article 340.

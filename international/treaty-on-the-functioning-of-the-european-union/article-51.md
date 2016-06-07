@@ -1,0 +1,7 @@
+# Article 51
+
+(ex Article 45 TEC)
+
+The provisions of this Chapter shall not apply, so far as any given Member State is concerned, to activities which in that State are connected, even occasionally, with the exercise of official authority.
+
+The European Parliament and the Council, acting in accordance with the ordinary legislative procedure, may rule that the provisions of this Chapter shall not apply to certain activities.

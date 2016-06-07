@@ -1,0 +1,5 @@
+# Article 217
+
+(ex Article 310 TEC)
+
+The Union may conclude with one or more third countries or international organisations agreements establishing an association involving reciprocal rights and obligations, common action and special procedure.

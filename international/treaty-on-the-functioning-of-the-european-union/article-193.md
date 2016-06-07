@@ -1,0 +1,5 @@
+# Article 193
+
+(ex Article 176 TEC)
+
+The protective measures adopted pursuant to Article 192 shall not prevent any Member State from maintaining or introducing more stringent protective measures. Such measures must be compatible with the Treaties. They shall be notified to the Commission.

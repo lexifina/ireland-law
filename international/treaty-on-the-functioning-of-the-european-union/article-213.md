@@ -1,0 +1,3 @@
+# Article 213
+
+When the situation in a third country requires urgent financial assistance from the Union, the Council shall adopt the necessary decisions on a proposal from the Commission.

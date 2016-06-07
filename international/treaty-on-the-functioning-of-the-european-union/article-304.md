@@ -1,0 +1,9 @@
+# Article 304
+
+(ex Article 262 TEC)
+
+The Committee shall be consulted by the European Parliament, by the Council or by the Commission where the Treaties so provide. The Committee may be consulted by these institutions in all cases in which they consider it appropriate. It may issue an opinion on its own initiative in cases in which it considers such action appropriate.
+
+The European Parliament, the Council or the Commission shall, if it considers it necessary, set the Committee, for the submission of its opinion, a time limit which may not be less than one month from the date on which the chairman receives notification to this effect. Upon expiry of the time limit, the absence of an opinion shall not prevent further action.
+
+The opinion of the Committee, together with a record of the proceedings, shall be forwarded to the European Parliament, to the Council and to the Commission.
