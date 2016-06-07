@@ -1,0 +1,3 @@
+# Article 2
+
+In consequence of Article 1 and subject to Articles 3, 4 and 6, none of the provisions of Title V of Part Three of the Treaty on the Functioning of the European Union, no measure adopted pursuant to that Title, no provision of any international agreement concluded by the Union pursuant to that Title, and no decision of the Court of Justice interpreting any such provision or measure shall be binding upon or applicable in the United Kingdom or Ireland; and no such provision, measure or decision shall in any way affect the competences, rights and obligations of those States; and no such provision, measure or decision shall in any way affect the Community or Union acquis nor form part of Union law as they apply to the United Kingdom or Ireland.

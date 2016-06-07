@@ -1,0 +1,3 @@
+# Airteagal 6a
+
+Na rialacha a leagtar síos ar bhonn Airteagal 16 den Chonradh ar Fheidhmiú an Aontais Eorpaigh agus a bhaineann le próiseáil sonraí pearsanta ag na Ballstáit agus gníomhaíochtaí á gcur i gcrích acu a thig faoi raon feidhme Chaibidil 4 nó Chaibidil 5 de Theideal V de Chuid a Trí den Chonradh sin, ní bheidh siad ina gceangal ar an Ríocht Aontaithe ná ar Éirinn nuair nach mbeidh na rialacha ina gceangal orthu lena rialaítear cineálacha an chomhair bhreithiúnaigh in ábhair choiriúla nó cineálacha an chomhair phóilíneachta a cheanglaíonn na forálacha a leagtar síos ar bhonn Airteagal 16 a chomhlíonadh.
