@@ -1,0 +1,7 @@
+# Article 163
+
+(ex Article 147 TEC)
+
+The Fund shall be administered by the Commission.
+
+The Commission shall be assisted in this task by a Committee presided over by a Member of the Commission and composed of representatives of governments, trade unions and employers' organisations.

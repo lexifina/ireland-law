@@ -1,0 +1,5 @@
+# Article 204
+
+(ex Article 188 TEC)
+
+The provisions of Articles 198 to 203 shall apply to Greenland, subject to the specific provisions for Greenland set out in the Protocol on special arrangements for Greenland, annexed to the Treaties.

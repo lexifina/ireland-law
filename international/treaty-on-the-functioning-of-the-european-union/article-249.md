@@ -1,0 +1,7 @@
+# Article 249
+
+(ex Articles 218(2) and 212 TEC)
+
+1. The Commission shall adopt its Rules of Procedure so as to ensure that both it and its departments operate. It shall ensure that these Rules are published.
+
+2. The Commission shall publish annually, not later than one month before the opening of the session of the European Parliament, a general report on the activities of the Union.

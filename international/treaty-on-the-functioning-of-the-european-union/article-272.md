@@ -1,0 +1,5 @@
+# Article 272
+
+(ex Article 238 TEC)
+
+The Court of Justice of the European Union shall have jurisdiction to give judgment pursuant to any arbitration clause contained in a contract concluded by or on behalf of the Union, whether that contract be governed by public or private law.

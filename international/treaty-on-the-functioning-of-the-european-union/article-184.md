@@ -1,0 +1,7 @@
+# Article 184
+
+(ex Article 168 TEC)
+
+In implementing the multiannual framework programme, supplementary programmes may be decided on involving the participation of certain Member States only, which shall finance them subject to possible Union participation.
+
+The Union shall adopt the rules applicable to supplementary programmes, particularly as regards the dissemination of knowledge and access by other Member States.

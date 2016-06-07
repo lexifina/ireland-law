@@ -1,0 +1,7 @@
+# Article 232
+
+(ex Article 199 TEC)
+
+The European Parliament shall adopt its Rules of Procedure, acting by a majority of its Members.
+
+The proceedings of the European Parliament shall be published in the manner laid down in the Treaties and in its Rules of Procedure.

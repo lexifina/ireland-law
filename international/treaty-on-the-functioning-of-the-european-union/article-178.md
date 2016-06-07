@@ -1,0 +1,7 @@
+# Article 178
+
+(ex Article 162 TEC)
+
+Implementing regulations relating to the European Regional Development Fund shall be taken by the European Parliament and the Council, acting in accordance with the ordinary legislative procedure and after consulting the Economic and Social Committee and the Committee of the Regions.
+
+With regard to the European Agricultural Guidance and Guarantee Fund, Guidance Section, and the European Social Fund, Articles 43 and 164 respectively shall continue to apply.

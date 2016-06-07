@@ -1,0 +1,5 @@
+# Article 277
+
+(ex Article 241 TEC)
+
+Notwithstanding the expiry of the period laid down in Article 263, sixth paragraph, any party may, in proceedings in which an act of general application adopted by an institution, body, office or agency of the Union is at issue, plead the grounds specified in Article 263, second paragraph, in order to invoke before the Court of Justice of the European Union the inapplicability of that act.

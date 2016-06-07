@@ -1,0 +1,5 @@
+# Article 241
+
+(ex Article 208 TEC)
+
+The Council, acting by a simple majority, may request the Commission to undertake any studies the Council considers desirable for the attainment of the common objectives, and to submit to it any appropriate proposals. If the Commission does not submit a proposal, it shall inform the Council of the reasons.

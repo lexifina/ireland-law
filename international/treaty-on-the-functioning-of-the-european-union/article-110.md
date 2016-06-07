@@ -1,0 +1,7 @@
+# Article 110
+
+(ex Article 90 TEC)
+
+No Member State shall impose, directly or indirectly, on the products of other Member States any internal taxation of any kind in excess of that imposed directly or indirectly on similar domestic products.
+
+Furthermore, no Member State shall impose on the products of other Member States any internal taxation of such a nature as to afford indirect protection to other products.

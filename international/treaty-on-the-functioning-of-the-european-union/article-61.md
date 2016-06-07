@@ -1,0 +1,5 @@
+# Article 61
+
+(ex Article 54 TEC)
+
+As long as restrictions on freedom to provide services have not been abolished, each Member State shall apply such restrictions without distinction on grounds of nationality or residence to all persons providing services within the meaning of the first paragraph of Article 56.

@@ -1,0 +1,5 @@
+# Article 224
+
+(ex Article 191, second subparagraph, TEC)
+
+The European Parliament and the Council, acting in accordance with the ordinary legislative procedure, by means of regulations, shall lay down the regulations governing political parties at European level referred to in Article 10(4) of the Treaty on European Union and in particular the rules regarding their funding.

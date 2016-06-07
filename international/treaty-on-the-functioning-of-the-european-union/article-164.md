@@ -1,0 +1,5 @@
+# Article 164
+
+(ex Article 148 TEC)
+
+The European Parliament and the Council, acting in accordance with the ordinary legislative procedure and after consulting the Economic and Social Committee and the Committee of the Regions, shall adopt implementing regulations relating to the European Social Fund.

@@ -1,0 +1,5 @@
+# Article 227
+
+(ex Article 194 TEC)
+
+Any citizen of the Union, and any natural or legal person residing or having its registered office in a Member State, shall have the right to address, individually or in association with other citizens or persons, a petition to the European Parliament on a matter which comes within the Union's fields of activity and which affects him, her or it directly.

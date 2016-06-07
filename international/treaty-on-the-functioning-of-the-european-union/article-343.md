@@ -1,0 +1,5 @@
+# Article 343
+
+(ex Article 291 TEC)
+
+The Union shall enjoy in the territories of the Member States such privileges and immunities as are necessary for the performance of its tasks, under the conditions laid down in the Protocol of 8 April 1965 on the privileges and immunities of the European Union. The same shall apply to the European Central Bank and the European Investment Bank.

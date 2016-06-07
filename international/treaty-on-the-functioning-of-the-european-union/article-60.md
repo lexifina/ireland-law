@@ -1,0 +1,7 @@
+# Article 60
+
+(ex Article 53 TEC)
+
+The Member States shall endeavour to undertake the liberalisation of services beyond the extent required by the directives issued pursuant to Article 59(1), if their general economic situation and the situation of the economic sector concerned so permit.
+
+To this end, the Commission shall make recommendations to the Member States concerned.
