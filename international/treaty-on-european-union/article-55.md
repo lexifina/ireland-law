@@ -1,0 +1,13 @@
+# Article 55
+
+(ex Article 53 TEU)
+
+1. This Treaty, drawn up in a single original in the Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Irish, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Slovak, Slovenian, Spanish and Swedish languages, the texts in each of these languages being equally authentic, shall be deposited in the archives of the Government of the Italian Republic, which will transmit a certified copy to each of the governments of the other signatory States.
+
+2. This Treaty may also be translated into any other languages as determined by Member States among those which, in accordance with their constitutional order, enjoy official status in all or part of their territory. A certified copy of such translations shall be provided by the Member States concerned to be deposited in the archives of the Council.
+
+IN WITNESS WHEREOF the undersigned Plenipotentiaries have signed this Treaty.
+
+Done at Maastricht on the seventh day of February in the year one thousand nine hundred and ninety-two.
+
+(List of signatories not reproduced)
