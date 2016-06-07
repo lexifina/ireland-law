@@ -1,0 +1,3 @@
+# Notes
+
+(1) The Republic of Bulgaria, the Czech Republic, the Kingdom of Denmark, the Republic of Estonia, Ireland, the Hellenic Republic, the Kingdom of Spain, the Republic of Croatia, the Republic of Cyprus, the Republic of Latvia, the Republic of Lithuania, the Republic of Hungary, the Republic of Malta, the Republic of Austria, the Republic of Poland, the Portuguese Republic, Romania, the Republic of Slovenia, the Slovak Republic, the Republic of Finland, the Kingdom of Sweden and United Kingdom of Great Britain and Northern Ireland have since become members of the European Atomic Energy Community.

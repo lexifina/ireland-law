@@ -1,0 +1,5 @@
+# Article 105
+
+The provisions of this Treaty shall not be invoked so as to prevent the implementation of agreements or contracts concluded before 1 January 1958 or, for acceding States, before the date of their accession, by a Member State, a person or an undertaking with a third State, an international organisation or a national of a third State where such agreements or contracts have been communicated to the Commission not later than 30 days after the aforesaid dates.
+
+Agreements or contracts concluded between 25 March 1957 and 1 January 1958 or, for acceding States, between the signature of the instrument of accession and the date of their accession, by a person or an undertaking with a third State, an international organisation or a national of a third State shall not, however, be invoked as grounds for failure to implement this Treaty if, in the opinion of the Court of Justice of the European Union, ruling on an application from the Commission, one of the decisive reasons on the part of either of the parties in concluding the agreement or contract was an intention to evade the provisions of this Treaty.
