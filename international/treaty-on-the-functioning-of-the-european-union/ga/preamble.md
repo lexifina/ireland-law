@@ -20,7 +20,11 @@ AR A BHEITH BEARTAITHE ACU tríd an gcomhthiomsú sin ar a n-acmhainní an tsío
 
 AR A BHEITH DE RÚN DAINGEAN ACU forbairt an fheasa ar an leibhéal is airde i measc a bpobail a chur ar aghaidh trí rochtain fhorleathan a bheith ann ar oideachas agus tríd an bhfios sin a thabhairt suas chun dáta go leanúnach,
 
+TAR ÉIS NA DAOINE SEO A LEANAS A CHEAPADH mar Lánchumhachtaigh:
+
 (liosta na lánchumhachtach gan atáirgeadh)
+
+NOCH A RINNE, tar éis dóibh a lánchumhachtaí, agus iad i bhfoirm cheart chuí, a thabhairt ar aird dá chéile, comhaontú mar a leanas.
 
 CUID A hAON
 
