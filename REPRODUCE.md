@@ -2029,7 +2029,7 @@ machine has no time-zone database. No day in this corpus is before 1970. The com
 
 ## People and models
 
-The builder, checker and tests were written by an AI agent (Claude, Anthropic, model Opus 5.5) working for Lexifina, under
+The builder, checker and tests were written by an AI agent working for Lexifina, under
 the instructions of Lexifina's staff. No AI model wrote, summarised or edited legal text, and no model runs at build
 time: the commit messages quote the Commission's annotations and are otherwise fixed templates.
 
